@@ -1,0 +1,9 @@
+{
+    "scripts": {
+        "test": "jest"
+    },
+    "devDependencies": {
+        "jest": "^29.0.0",
+        "selenium-webdriver": "^4.0.0"
+    }
+}
